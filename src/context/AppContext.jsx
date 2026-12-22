@@ -145,7 +145,7 @@ export function AppProvider({ children }) {
         .map((c) => {
           const p = products.find((prod) => prod.id === c.productId)
           if (!p) return null
-          return { id: p.id, name: p.name, qty: c.qty, price: p.price }
+          return { id: p.id, name: p.name, qty: c.qty, price: p.price, image: p.image, volume: p.volume }
         })
         .filter(Boolean)
 

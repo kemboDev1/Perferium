@@ -1,7 +1,6 @@
 import { MotionConfig } from 'framer-motion'
 import { AppProvider, useApp } from './context/AppContext'
 import { SnowCanvas } from './components/SnowCanvas'
-import { DesktopRail } from './components/DesktopRail'
 import { Navbar } from './components/Navbar'
 import { AppSidebar } from './components/AppSidebar'
 import { Hero } from './components/Hero'
@@ -29,23 +28,19 @@ function AppContent() {
         <AdminDashboard />
       ) : (
         <>
-          <DesktopRail />
-          <div className="lg:pl-[72px]">
-            <Navbar />
-            <main>
-              <Hero />
-              <MarqueeStrip />
-              <Collections />
-              <Catalog />
-              <Spotlight />
-              <StorySection />
-            </main>
-            <Footer />
-          </div>
+          <Navbar />
+          <main>
+            <Hero />
+            <MarqueeStrip />
+            <Collections />
+            <Catalog />
+            <Spotlight />
+            <StorySection />
+          </main>
+          <Footer />
         </>
       )}
 
-      {/* Global Slide-over Drawers & Modals */}
       <AppSidebar />
       <FavoritesDrawer />
       <CartDrawer />

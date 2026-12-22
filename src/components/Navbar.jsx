@@ -30,13 +30,13 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 lg:left-[72px] ${
+      className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
         scrolled
           ? 'surface-glass border-b shadow-[var(--shadow-sm)] py-2.5'
-          : 'bg-transparent py-3.5 sm:py-4'
+          : 'bg-gradient-to-b from-black/50 to-transparent py-3.5'
       }`}
     >
-      <div className="mx-auto flex max-w-7xl items-center justify-between gap-2 px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-2 px-4 sm:px-6 lg:px-8">
         {/* Left: Sidebar Trigger + Brand */}
         <div className="flex items-center gap-2 sm:gap-3">
           <button

@@ -44,9 +44,9 @@ export function Catalog() {
   return (
     <section
       id="catalog"
-      className="border-t border-[var(--border)] bg-[var(--bg-subtle)]/55 py-16 sm:py-24"
+      className="border-t border-[var(--border)] bg-[var(--bg-subtle)]/50 py-12 sm:py-16"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         {/* Heading */}
         <div className="mb-8 flex flex-col gap-3 sm:mb-10 md:flex-row md:items-end md:justify-between">
           <div>
@@ -123,7 +123,7 @@ export function Catalog() {
 
         {/* Grid */}
         {filteredProducts.length > 0 ? (
-          <div className="grid gap-4 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4 lg:gap-6">
+          <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 lg:gap-5">
             {filteredProducts.map((product, index) => (
               <ProductCard key={product.id} product={product} index={index} />
             ))}

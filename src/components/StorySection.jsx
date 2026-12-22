@@ -29,9 +29,9 @@ export function StorySection() {
   return (
     <section
       id="story"
-      className="border-t border-[var(--border)] bg-[var(--bg-subtle)]/45 py-16 sm:py-24"
+      className="border-t border-[var(--border)] bg-[var(--bg-subtle)]/45 py-12 sm:py-16"
     >
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         {/* Craftsmanship Pillars */}
         <div className="mb-10 max-w-xl sm:mb-12">
           <p className="text-[11px] font-semibold uppercase tracking-[0.2em] text-[var(--accent)]">

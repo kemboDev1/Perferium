@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#1d2738"/>
+      <stop offset="55%" stop-color="#0d131d"/>
+      <stop offset="100%" stop-color="#06090f"/>
+    </radialGradient>
+    <radialGradient id="goldAura" cx="50%" cy="48%" r="36%">
+      <stop offset="0%" stop-color="#d8be92" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#d8be92" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="goldLine" x1="256" y1="220" x2="768" y2="820" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f5e9cf"/>
+      <stop offset="50%" stop-color="#d8be92"/>
+      <stop offset="100%" stop-color="#a8844c"/>
+    </linearGradient>
+    <linearGradient id="capGrad" x1="416" y1="224" x2="608" y2="324" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f2e4c7"/>
+      <stop offset="48%" stop-color="#cfb27e"/>
+      <stop offset="100%" stop-color="#9e7b44"/>
+    </linearGradient>
+    <linearGradient id="liquidGrad" x1="512" y1="430" x2="512" y2="700" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ebd7b3" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#a8844c" stop-opacity="0.16"/>
+    </linearGradient>
+    <linearGradient id="frostRing" x1="160" y1="160" x2="864" y2="864" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#a9c8e6" stop-opacity="0.48"/>
+      <stop offset="50%" stop-color="#d8be92" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#a9c8e6" stop-opacity="0.18"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Deep Obsidian Midnight Canvas -->
+  <rect width="1024" height="1024" fill="url(#bgGlow)"/>
+  <circle cx="512" cy="492" r="390" fill="url(#goldAura)"/>
+
+  <!-- Double Architectural Framing Rings (safe inside Telegram circular crop) -->
+  <circle cx="512" cy="512" r="416" stroke="url(#frostRing)" stroke-width="2.5"/>
+  <circle cx="512" cy="512" r="392" stroke="#d8be92" stroke-opacity="0.16" stroke-width="1.5" stroke-dasharray="6 10"/>
+
+  <!-- Subtle Winter Crystal Accent Stars -->
+  <path d="M292 318L297 336L315 341L297 346L292 364L287 346L269 341L287 336L292 318Z" fill="#dcebfb" fill-opacity="0.72"/>
+  <path d="M744 352L748 365L761 369L748 373L744 386L740 373L727 369L740 365L744 352Z" fill="#f3e6cc" fill-opacity="0.8"/>
+  <circle cx="712" cy="284" r="3.5" fill="#dcebfb" fill-opacity="0.65"/>
+  <circle cx="274" cy="458" r="2.5" fill="#ebd7b3" fill-opacity="0.5"/>
+
+  <!-- Minimalist Luxury Perfume Flacon -->
+  <!-- Brushed Gold Cap -->
+  <rect x="424" y="230" width="176" height="86" rx="18" fill="url(#capGrad)"/>
+  <line x1="452" y1="252" x2="572" y2="252" stroke="#fff7e6" stroke-opacity="0.45" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Neck Collar -->
+  <rect x="460" y="316" width="104" height="44" rx="4" fill="#9c7c49"/>
+  <rect x="460" y="316" width="104" height="10" fill="#ebd7b3" fill-opacity="0.4"/>
+
+  <!-- Outer Faceted Glass Body -->
+  <path
+    d="M352 436C352 394.026 386.026 360 428 360H596C637.974 360 672 394.026 672 436V646C672 687.974 637.974 722 596 722H428C386.026 722 352 687.974 352 646V436Z"
+    fill="#101824"
+    fill-opacity="0.85"
+    stroke="url(#goldLine)"
+    stroke-width="10"
+  />
+
+  <!-- Inner Crystal Liquid Fill -->
+  <path
+    d="M388 456C388 430.595 408.595 410 434 410H590C615.405 410 636 430.595 636 456V636C636 661.405 615.405 682 590 682H434C408.595 682 388 661.405 388 636V456Z"
+    fill="url(#liquidGrad)"
+    stroke="#d8be92"
+    stroke-opacity="0.28"
+    stroke-width="2"
+  />
+
+  <!-- Vertical Glass Highlight -->
+  <path d="M418 450V632" stroke="#f5e9cf" stroke-opacity="0.32" stroke-width="4" stroke-linecap="round"/>
+
+  <!-- Center Winter Star Emblem inside Flacon -->
+  <path
+    d="M512 478L527 528L577 543L527 558L512 608L497 558L447 543L497 528L512 478Z"
+    fill="url(#goldLine)"
+  />
+  <path
+    d="M512 508L520 535L547 543L520 551L512 578L504 551L477 543L504 535L512 508Z"
+    fill="#fff9ec"
+    fill-opacity="0.85"
+  />
+
+  <!-- Brand Wordmark inside safe crop zone -->
+  <text
+    x="512"
+    y="804"
+    text-anchor="middle"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="44"
+    font-weight="600"
+    letter-spacing="16"
+    fill="#f2e4c7"
+  >AUREVAIL</text>
+</svg>

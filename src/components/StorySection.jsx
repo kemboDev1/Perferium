@@ -3,9 +3,10 @@ import { motion } from 'framer-motion'
 import { Snowflake, Clock, Gem, ArrowRight, Check } from 'lucide-react'
 import { useApp } from '../context/AppContext'
 import { testimonials } from '../data/initialData'
+import { notifyNewSubscriber } from '../utils/telegram'
 
 export function StorySection() {
-  const { lang, t, pushToast } = useApp()
+  const { lang, t, pushToast, storeInfo } = useApp()
   const [email, setEmail] = useState('')
   const [subscribed, setSubscribed] = useState(false)
 
@@ -17,10 +18,12 @@ export function StorySection() {
 
   const handleSubscribe = (e) => {
     e.preventDefault()
-    if (!email.trim()) return
+    const cleanEmail = email.trim()
+    if (!cleanEmail) return
     setSubscribed(true)
     setEmail('')
     pushToast(t.newsletter.success)
+    void notifyNewSubscriber(cleanEmail, storeInfo)
   }
 
   return (

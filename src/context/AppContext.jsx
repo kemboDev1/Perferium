@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useState, useCallback, useMemo } from 'react'
 import { translations } from '../i18n/translations'
 import { initialProducts, initialOrders, initialStoreInfo } from '../data/initialData'
+import { notifyNewOrder } from '../utils/telegram'
 
 const AppContext = createContext(null)
 
@@ -172,9 +173,10 @@ export function AppProvider({ children }) {
       )
       setCart([])
       pushToast(t.toasts.orderPlaced)
+      void notifyNewOrder(order, storeInfo)
       return order
     },
-    [cart, products, storeInfo.deliveryFee, pushToast, t.toasts.orderPlaced],
+    [cart, products, storeInfo, pushToast, t.toasts.orderPlaced],
   )
 
   const loginAdmin = useCallback(

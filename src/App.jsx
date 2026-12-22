@@ -1,9 +1,11 @@
 import { MotionConfig } from 'framer-motion'
 import { AppProvider, useApp } from './context/AppContext'
 import { SnowCanvas } from './components/SnowCanvas'
+import { DesktopRail } from './components/DesktopRail'
 import { Navbar } from './components/Navbar'
 import { AppSidebar } from './components/AppSidebar'
 import { Hero } from './components/Hero'
+import { MarqueeStrip } from './components/MarqueeStrip'
 import { Collections } from './components/Collections'
 import { Catalog } from './components/Catalog'
 import { Spotlight } from './components/Spotlight'
@@ -27,15 +29,19 @@ function AppContent() {
         <AdminDashboard />
       ) : (
         <>
-          <Navbar />
-          <main>
-            <Hero />
-            <Collections />
-            <Catalog />
-            <Spotlight />
-            <StorySection />
-          </main>
-          <Footer />
+          <DesktopRail />
+          <div className="lg:pl-[72px]">
+            <Navbar />
+            <main>
+              <Hero />
+              <MarqueeStrip />
+              <Collections />
+              <Catalog />
+              <Spotlight />
+              <StorySection />
+            </main>
+            <Footer />
+          </div>
         </>
       )}
 

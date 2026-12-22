@@ -30,7 +30,7 @@ export function Navbar() {
 
   return (
     <header
-      className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 ${
+      className={`fixed inset-x-0 top-0 z-40 transition-all duration-300 lg:left-[72px] ${
         scrolled
           ? 'surface-glass border-b shadow-[var(--shadow-sm)] py-2.5'
           : 'bg-transparent py-3.5 sm:py-4'

@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react'
+import { motion } from 'framer-motion'
 import { Search, SlidersHorizontal } from 'lucide-react'
 import { useApp } from '../context/AppContext'
 import { ProductCard } from './ProductCard'
@@ -72,13 +73,20 @@ export function Catalog() {
                   key={f.key}
                   type="button"
                   onClick={() => setCatalogFilter(f.key)}
-                  className={`min-h-[40px] shrink-0 rounded-full border px-4 text-xs font-semibold transition-all ${
+                  className={`relative min-h-[40px] shrink-0 rounded-full border px-4 text-xs font-semibold transition-colors ${
                     active
-                      ? 'border-[var(--text)] bg-[var(--text)] text-[var(--bg)] shadow-sm'
+                      ? 'border-transparent text-[var(--bg)]'
                       : 'border-[var(--border)] bg-[var(--surface)] text-[var(--text-secondary)] hover:border-[var(--accent)] hover:text-[var(--text)]'
                   }`}
                 >
-                  {f.label}
+                  {active && (
+                    <motion.span
+                      layoutId="catalog-active-pill"
+                      transition={{ type: 'spring', stiffness: 360, damping: 30 }}
+                      className="absolute inset-0 -z-0 rounded-full bg-[var(--text)] shadow-sm"
+                    />
+                  )}
+                  <span className="relative z-10">{f.label}</span>
                 </button>
               )
             })}
